@@ -10,6 +10,8 @@ Which marketing channels bring leads that become won deals, and how much do thos
 ## Contents
 `Olist_Marketing_Funnel.pbix`: five-page Power BI report (Overview, Channels, Revenue, Segments, About). Star schema: FactLeads (one row per lead) and FactSales (seller x month x category) share DimChannel, DimDate, DimSegment and DimLandingPage. Two date roles on FactLeads: contact date (active) and close date (inactive, used with USERELATIONSHIP). DAX measures include leads, won deals, win rate, days to close, funnel value and seller GMV.
 
+`Olist_Marketing_Funnel_Report.pdf`: PDF export of the five report pages.
+
 ## Code
 The data was cleaned and modelled with Python and queried with SQL before the Power BI build. This repository currently holds the report and this README only.
 
